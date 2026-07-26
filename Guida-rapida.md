@@ -1,4 +1,10 @@
-# Guida rapida
+# Guida rapida / Quick start
+
+[Italiano](#italiano) · [English](#english)
+
+![Unified application menu](https://raw.githubusercontent.com/astropuzzo/astroproject-forge/master/docs/images/app-menu.png)
+
+## Italiano
 
 ## 1. Aggiungi i dati
 
@@ -43,3 +49,49 @@ Apri **Esporta**, scegli una destinazione e avvia l’operazione. Gli originali 
 
 Apri **Menu → Guida rapida** o **Menu → Segnala un problema**. Non servono termini tecnici: descrivi cosa hai fatto e cosa ti aspettavi.
 
+---
+
+## English
+
+### 1. Add your data
+
+Open **Sources** and choose **+ Folder** or **+ File**. FITS and XISF from any acquisition software are accepted when their headers or paths provide enough metadata.
+
+### 2. Add calibration Masters
+
+Under **Calibration libraries**, connect one or more Dark/Bias folders. The library path is not hard-coded: you can replace it, reorder priorities or use multiple libraries.
+
+### 3. Fill only missing values
+
+Gain, Offset and Setpoint under **Defaults** are fallbacks. Headers remain authoritative. Leave a value empty when you do not want to force it.
+
+### 4. Analyze
+
+Choose **Analyze again**. The project is organized as:
+
+```text
+Filter
+└── Configuration session
+    ├── Observing nights
+    ├── Session Flats
+    ├── Master Dark
+    └── Master Bias
+```
+
+Frames captured after midnight remain in the previous observing night until the boundary configured under **Astronomical night**.
+
+### 5. Resolve warnings
+
+Select a group or file to open the Inspector. You can correct ambiguous metadata or manually link a Flat Set to one file, multiple nights or a complete session.
+
+### 6. Check WBPP
+
+Open **WBPP**. Enter only the Grouping Keywords shown by the app, with `Pre = ON` and `Post = OFF`.
+
+### 7. Export
+
+Open **Export**, choose a destination and start. Original files are never modified. The exported project contains organized copies, grouping metadata and verification reports.
+
+### Need help?
+
+Use **Menu → Quick guide** or **Menu → Report a problem**. No technical language is required: describe what you did, what happened and what you expected.
