@@ -1,27 +1,35 @@
-# AstroProject Forge — User guide / Guida utente
+# AstroProject Forge
 
-[Italiano](#italiano) · [English](#english)
+[Download](https://github.com/astropuzzo/astroproject-forge/releases/latest) · [Report a problem](https://github.com/astropuzzo/astroproject-forge/issues/new?template=bug_report.yml)
 
 ![AstroProject Forge project map](https://raw.githubusercontent.com/astropuzzo/astroproject-forge/master/docs/images/project-map.png)
 
-## Italiano
+## Da acquisizione a WBPP
 
-AstroProject Forge prepara acquisizioni FITS/XISF multisessione per PixInsight WeightedBatchPreprocessing. Legge i metadati, ricostruisce le notti astronomiche, collega Flat/Dark/Bias e crea una struttura verificabile senza modificare gli originali.
+1. Aggiungi file o cartelle FITS/XISF.
+2. Collega le Master Library Dark/Bias.
+3. Premi **Analizza**.
+4. Risolvi soltanto gli elementi indicati come da rivedere.
+5. Controlla la pagina **WBPP**.
+6. Esporta il progetto.
 
-1. [Primo progetto](Guida-rapida)
-2. [Preparare la Master Library](Master-Library)
-3. [Configurare WBPP](WBPP)
-4. [Controllare la qualità](Quality)
-5. [Risolvere o segnalare un problema](Problemi)
+[Apri la guida passo per passo](Guida-rapida)
 
-## English
+## From acquisition to WBPP
 
-AstroProject Forge prepares multi-session FITS/XISF acquisitions for PixInsight WeightedBatchPreprocessing. It reads metadata, reconstructs observing nights, matches Flat/Dark/Bias frames and creates a verifiable structure without modifying the originals.
+1. Add FITS/XISF files or folders.
+2. Connect your Dark/Bias Master Libraries.
+3. Select **Analyze**.
+4. Resolve only the items marked for review.
+5. Check the **WBPP** page.
+6. Export the project.
 
-1. [Create your first project](Quick-start)
-2. [Prepare the Master Library](Master-Library)
-3. [Configure WBPP](WBPP)
-4. [Review frame quality](Quality)
-5. [Troubleshoot or report a problem](Problemi)
+[Open the step-by-step guide](Guida-rapida)
 
-> **Transparency / Trasparenza:** this beta was created entirely through AI-assisted vibe coding by Gianmarco Spagnoli (@astropuzzo), who is not a trained software developer. Always verify calibration assignments and report errors. / Questa beta è stata creata interamente tramite vibe coding assistito da AI da Gianmarco Spagnoli (@astropuzzo), che non ha una formazione da sviluppatore. Verifica sempre le calibrazioni e segnala gli errori.
+## Guide
+
+- [First project / Primo progetto](Guida-rapida)
+- [Master Library](Master-Library)
+- [WBPP Grouping Keywords](WBPP)
+- [Frame quality / Qualità](Quality)
+- [Troubleshooting / Problemi](Problemi)

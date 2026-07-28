@@ -1,10 +1,9 @@
 **AstroProject Forge**
 
-- [Home / Guida](Home)
-- [Guida rapida / Quick start](Guida-rapida)
-- [Quick start / Guida rapida](Quick-start)
+- [Home](Home)
+- [Quick start / Guida rapida](Guida-rapida)
 - [Master Library](Master-Library)
 - [WBPP](WBPP)
-- [Quality](Quality)
-- [Problemi / Troubleshooting](Problemi)
-- [Repository / Codice](https://github.com/astropuzzo/astroproject-forge)
+- [Quality / Qualità](Quality)
+- [Help / Problemi](Problemi)
+- [Download](https://github.com/astropuzzo/astroproject-forge/releases/latest)
