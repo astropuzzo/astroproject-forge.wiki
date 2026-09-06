@@ -4,25 +4,25 @@
 
 ![AstroProject Forge project map](https://raw.githubusercontent.com/astropuzzo/astroproject-forge/master/docs/images/project-map.png)
 
-## Da acquisizione a WBPP
+## Percorso principale
 
-1. Aggiungi file o cartelle FITS/XISF.
-2. Collega le Master Library Dark/Bias.
-3. Premi **Analizza**.
-4. Risolvi soltanto gli elementi indicati come da rivedere.
-5. Controlla la pagina **WBPP**.
-6. Esporta il progetto.
+1. **Progetto** — importa FITS/XISF e premi **Analizza**.
+2. **Calibrazioni** — risolvi soltanto gli elementi segnalati. Se non ce ne sono, passa oltre.
+3. **Esportazione** — scegli la destinazione, crea la struttura ed esporta.
+4. **PixInsight WBPP** — inserisci le Grouping Keywords proposte.
+
+**Statistiche** e **Qualità** sono facoltative. **Master Library** è uno strumento indipendente.
 
 [Apri la guida passo per passo](Guida-rapida)
 
-## From acquisition to WBPP
+## Main workflow
 
-1. Add FITS/XISF files or folders.
-2. Connect your Dark/Bias Master Libraries.
-3. Select **Analyze**.
-4. Resolve only the items marked for review.
-5. Check the **WBPP** page.
-6. Export the project.
+1. **Project** — import FITS/XISF and select **Analyze**.
+2. **Calibrations** — resolve only reported items. Skip this page when there are none.
+3. **Export** — choose a destination, build the structure and export.
+4. **PixInsight WBPP** — enter the suggested Grouping Keywords.
+
+**Statistics** and **Quality** are optional. **Master Library** is an independent tool.
 
 [Open the step-by-step guide](Guida-rapida)
 
