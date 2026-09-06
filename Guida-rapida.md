@@ -31,7 +31,9 @@ Filtro
     └── Master Bias
 ```
 
-I file dopo mezzanotte restano nella notte precedente fino all’ora configurata in **Notte astronomica**.
+Gli scatti dopo mezzanotte restano insieme a quelli della sera precedente. Con il valore
+consigliato `12`, gli scatti del 24 giugno alle 22:30 e del 25 giugno alle 03:10 sono la
+stessa notte: 24 giugno.
 
 ## 5. Risolvi gli avvisi
 
@@ -39,11 +41,11 @@ Seleziona un gruppo o un file per aprire l’Inspector. Puoi correggere metadati
 
 ## 6. Controlla WBPP
 
-Apri **WBPP**. Copia in PixInsight soltanto le Grouping Keyword mostrate dall’app, con `Pre = ON` e `Post = OFF`.
+Apri **PixInsight WBPP**. Copia in PixInsight soltanto le Grouping Keyword mostrate dall’app, con `Pre = ON` e `Post = OFF`.
 
 ## 7. Esporta
 
-Apri **Esporta**, scegli una destinazione e avvia l’operazione. Gli originali non vengono modificati. Il progetto esportato contiene copie organizzate, metadati di gruppo e report di verifica.
+Apri **Esportazione**, scegli una destinazione, seleziona **Crea struttura** e poi **Esporta progetto**. Ripetendo l’esportazione vengono aggiunti soltanto i file nuovi.
 
 ## Serve aiuto?
 
@@ -78,7 +80,8 @@ Filter
     └── Master Bias
 ```
 
-Frames captured after midnight remain in the previous observing night until the boundary configured under **Astronomical night**.
+Frames captured after midnight stay with the previous evening. With the recommended value
+`12`, June 24 at 22:30 and June 25 at 03:10 belong to the same night: June 24.
 
 ### 5. Resolve warnings
 
@@ -86,11 +89,11 @@ Select a group or file to open the Inspector. You can correct ambiguous metadata
 
 ### 6. Check WBPP
 
-Open **WBPP**. Enter only the Grouping Keywords shown by the app, with `Pre = ON` and `Post = OFF`.
+Open **PixInsight WBPP**. Enter only the Grouping Keywords shown by the app, with `Pre = ON` and `Post = OFF`.
 
 ### 7. Export
 
-Open **Export**, choose a destination and start. Original files are never modified. The exported project contains organized copies, grouping metadata and verification reports.
+Open **Export**, choose a destination, select **Build structure**, then **Export project**. Repeating the export adds only new files.
 
 ### Need help?
 

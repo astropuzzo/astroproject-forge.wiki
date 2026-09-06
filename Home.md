@@ -33,3 +33,4 @@
 - [WBPP Grouping Keywords](WBPP)
 - [Frame quality / Qualità](Quality)
 - [Troubleshooting / Problemi](Problemi)
+- [macOS installation / Installazione macOS](Installazione-macOS)
