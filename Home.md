@@ -9,7 +9,7 @@
 1. **Progetto** — importa FITS/XISF e premi **Analizza**.
 2. **Calibrazioni** — risolvi soltanto gli elementi segnalati. Se non ce ne sono, passa oltre.
 3. **Esportazione** — scegli la destinazione, crea la struttura ed esporta.
-4. **PixInsight WBPP** — inserisci le Grouping Keywords proposte.
+4. **PixInsight WBPP** — premi **Crea e apri in PixInsight**, controlla Calibration e poi avvia Run.
 
 **Statistiche** e **Qualità** sono facoltative. **Master Library** è uno strumento indipendente.
 
@@ -20,7 +20,7 @@
 1. **Project** — import FITS/XISF and select **Analyze**.
 2. **Calibrations** — resolve only reported items. Skip this page when there are none.
 3. **Export** — choose a destination, build the structure and export.
-4. **PixInsight WBPP** — enter the suggested Grouping Keywords.
+4. **PixInsight WBPP** — select **Create and open in PixInsight**, check Calibration, then start Run.
 
 **Statistics** and **Quality** are optional. **Master Library** is an independent tool.
 

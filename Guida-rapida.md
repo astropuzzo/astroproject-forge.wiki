@@ -39,13 +39,13 @@ stessa notte: 24 giugno.
 
 Seleziona un gruppo o un file per aprire l’Inspector. Puoi correggere metadati ambigui o collegare manualmente un Flat Set a un file, più notti o un’intera sessione.
 
-## 6. Controlla WBPP
-
-Apri **PixInsight WBPP**. Copia in PixInsight soltanto le Grouping Keyword mostrate dall’app, con `Pre = ON` e `Post = OFF`.
-
-## 7. Esporta
+## 6. Esporta
 
 Apri **Esportazione**, scegli una destinazione, seleziona **Crea struttura** e poi **Esporta progetto**. Ripetendo l’esportazione vengono aggiunti soltanto i file nuovi.
+
+## 7. Apri WBPP
+
+Apri **PixInsight WBPP** e premi **Crea e apri in PixInsight**. File, calibrazioni, keyword e cartella risultati vengono caricati in WBPP. Controlla **Calibration**, poi premi **Run**. Il pulsante dell’app non avvia l’elaborazione.
 
 ## Serve aiuto?
 
@@ -87,13 +87,13 @@ Frames captured after midnight stay with the previous evening. With the recommen
 
 Select a group or file to open the Inspector. You can correct ambiguous metadata or manually link a Flat Set to one file, multiple nights or a complete session.
 
-### 6. Check WBPP
-
-Open **PixInsight WBPP**. Enter only the Grouping Keywords shown by the app, with `Pre = ON` and `Post = OFF`.
-
-### 7. Export
+### 6. Export
 
 Open **Export**, choose a destination, select **Build structure**, then **Export project**. Repeating the export adds only new files.
+
+### 7. Open WBPP
+
+Open **PixInsight WBPP** and select **Create and open in PixInsight**. Files, calibrations, grouping keywords and output directory are loaded into WBPP. Check **Calibration**, then press **Run**. The app button does not start processing.
 
 ### Need help?
 

@@ -6,13 +6,19 @@
 
 ## Italiano
 
+Esporta il progetto, poi premi **Crea e apri in PixInsight** nella pagina WBPP. Si apre la finestra WBPP con file, calibrazioni, keyword e cartella risultati. Controlla **Calibration** e premi **Run** quando vuoi iniziare: l’app non avvia l’elaborazione da sola.
+
+Nel progetto vengono salvati un’icona `.xpsm` e uno script `.js`. Se apri l’XPSM manualmente, carica l’icona e applica globalmente l’istanza Script per aprire WBPP. Con la versione 1.8.1 rigenera le vecchie istanze vuote; non serve ricopiare le immagini.
+
+L’apertura diretta richiede PixInsight 1.9.4+ nel percorso standard. Verificata su Windows con PixInsight 1.9.5 / WBPP 3.1.0.
+
 La pagina **WBPP** calcola le Grouping Keyword necessarie dal progetto reale.
 
 - `FLATSET` separa Light dello stesso filtro che usano Flat diversi.
 - `DARKSET` compare quando Light equivalenti richiedono Dark diversi.
 - `BIASSET` compare quando servono Bias diversi.
 
-In WeightedBatchPreprocessing:
+Per impostare WBPP manualmente, anziché usare il pulsante:
 
 1. attiva **Grouping Keywords**;
 2. aggiungi soltanto le righe mostrate dall’app;
@@ -27,13 +33,19 @@ Prima di avviare l’elaborazione, apri **Calibration** in WBPP e controlla che 
 
 ## English
 
+Export the project, then select **Create and open in PixInsight** on the WBPP page. WBPP opens with files, calibrations, grouping keywords and the output directory loaded. Check **Calibration**, then press **Run** when ready. The app does not start processing automatically.
+
+The project contains a `.xpsm` process icon and a `.js` launcher. For manual XPSM use, load the icon and apply its Script instance globally to open WBPP. With version 1.8.1, regenerate earlier empty instances; copying the images again is unnecessary.
+
+Direct opening requires PixInsight 1.9.4+ in its standard location. Verified on Windows with PixInsight 1.9.5 / WBPP 3.1.0.
+
 The **WBPP** page calculates the required Grouping Keywords from the actual project.
 
 - `FLATSET` separates Light frames that use different Flats.
 - `DARKSET` appears when equivalent Lights require different Darks.
 - `BIASSET` appears when different Bias frames are required.
 
-In WeightedBatchPreprocessing:
+To configure WBPP manually instead of using the button:
 
 1. enable **Grouping Keywords**;
 2. add only the rows shown by the app;
